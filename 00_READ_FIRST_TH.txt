@@ -1,0 +1,9 @@
+Mobile Build 003.4 — GitHub Pages FULL RESTORE
+ใช้กับ Repository smart-investment-mobile เท่านั้น.
+ถ้าเว็บเดิมเปิด 003.4 ได้อยู่แล้ว ไม่ต้องอัปโหลดใหม่เพียงเพราะเปลี่ยนคอม.
+หากต้องอัปโหลดใหม่ ให้ Gateway ขึ้น Live ก่อน แตก ZIP อัปโหลดไฟล์ทั้งหมดที่ root ของ repo (index.html, sw.js, manifest.webmanifest, icon.png, icon512.png, .nojekyll).
+Settings > Pages > Deploy from a branch > main > /(root). เปิด https://sirpandaren164.github.io/smart-investment-mobile/
+ตั้งค่า APP_ACCESS_TOKEN เดิมจาก Render; จดจำเฉพาะเครื่องส่วนตัว. ไม่บันทึก Alpaca Secret ลง GitHub หรือหน้าเว็บ.
+พอร์ตและรหัสที่บันทึกในเบราว์เซอร์เครื่องเดิมไม่ได้ย้ายอัตโนมัติ. หากมี JSON export ใช้เมนูนำเข้า; ไม่มีข้อมูลส่วนตัวใน ZIP.
+README_003_4.txt และ TEST_RESULTS_003_4.txt เป็นเอกสารแพตช์เดิม; ไม่ต้องลงรุ่นก่อนหน้าเมื่อใช้ FULL RESTORE.
+WATCH ONLY; ไม่ใช่ระบบส่งคำสั่งจริง. ยังไม่ได้ทดสอบเชื่อมตลาดจริงใหม่.
